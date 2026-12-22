@@ -1,10 +1,10 @@
 Privacy Policy
 Application: Thermometer Smart
-Developer: Daniil Voloshin
+Developer: Artem Sokolov
 Effective date: 04.06.2025
 
 1. General Provisions
-This Privacy Policy governs the collection, use, storage and transfer of data received from users of the Thermometer Smart mobile application (hereinafter referred to as the "Application"), developed by individual developer Daniil Voloshin.
+This Privacy Policy governs the collection, use, storage and transfer of data received from users of the Thermometer Smart mobile application (hereinafter referred to as the "Application"), developed by individual developer Artem Sokolov.
 
 By using the Application, you agree to the terms of this Policy. If you do not agree to these terms, please do not use the Application.
 
